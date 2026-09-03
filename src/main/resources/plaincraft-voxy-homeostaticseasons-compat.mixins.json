@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "local.plaincraft.voxyhomeostaticcompat.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ColormapResolversMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
