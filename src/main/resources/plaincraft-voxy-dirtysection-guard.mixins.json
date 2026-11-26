@@ -1,0 +1,14 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "local.plaincraft.voxydirtysectionguard.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "local.plaincraft.voxydirtysectionguard.VoxyDirtySectionMixinPlugin",
+  "mixins": [
+    "WorldSectionMixin"
+  ],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

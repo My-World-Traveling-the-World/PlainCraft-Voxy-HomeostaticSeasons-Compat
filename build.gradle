@@ -15,6 +15,10 @@ dependencies {
     minecraft "com.mojang:minecraft:${project.minecraft_version}"
     mappings loom.officialMojangMappings()
     modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    // 区段守卫需要 Voxy 的真实类型签名，运行时仍使用整合包里的 Voxy。
+    def voxyJar = providers.gradleProperty('voxyJar').orElse(
+        'D:/minecraft/Plain Craft Launcher 2/.minecraft/versions/【云游四海】WAYFARING/mods/[voxy]兼容新版钠voxy-0.2.15-beta_sodium.jar')
+    compileOnly files(voxyJar.get())
 }
 
 processResources {

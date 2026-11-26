@@ -2,16 +2,24 @@
   "schemaVersion": 1,
   "id": "plaincraft_voxy_homeostaticseasons_compat",
   "version": "${version}",
-  "name": "PlainCraft Voxy Homeostatic Seasons Compat",
-  "description": "Repairs missing vanilla color resolver delegates used while Voxy bakes biome-tinted models.",
-  "environment": "client",
+  "name": "PlainCraft Voxy Compatibility",
+  "description": "Voxy renderer transition, dirty LOD section lifecycle and optional seasonal colormap fixes.",
+  "environment": "*",
   "mixins": [
-    "plaincraft-voxy-homeostaticseasons-compat.mixins.json"
+    "plaincraft-voxy-homeostaticseasons-compat.mixins.json",
+    "plaincraft-voxy-dirtysection-guard.mixins.json",
+    "plaincraft-voxy-dimension-transition.mixins.json"
   ],
   "depends": {
     "fabricloader": ">=0.19.3",
     "minecraft": "1.21.1",
-    "homeostaticseasons": "*",
     "voxy": "*"
+  },
+  "suggests": {
+    "homeostaticseasons": "*"
+  },
+  "breaks": {
+    "plaincraft-voxy-dirtysection-guard": "*",
+    "plaincraft_voxy_dimension_transition": "*"
   }
 }
